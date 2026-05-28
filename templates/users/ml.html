@@ -1,0 +1,40 @@
+{% extends 'users/userbase.html' %}
+
+{% block contents %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ML page</title>
+</head>
+<body>     
+
+<section id="services" class="services sections-bg">
+    <div class="container" data-aos="fade-up">
+
+        <div class="row gy-4" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="col-lg-4 col-md-6">
+                <div class="service-item position-relative">
+                    <div class="icon">
+                        <i class="bi bi-activity"></i>
+                    </div>
+                    <center>
+                        <h3>LRC</h3>
+                        <table border="1">
+                            <tr><td>LR_Accuracy:</td><td>{{ Sctest }}</td></tr>
+                            <tr><td>LR_f1score:</td><td>{{ f1 }}</td></tr>
+                        </table>
+                    </center>
+                </div>
+            </div><!-- End Service Item -->
+
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
+
+{% endblock %}

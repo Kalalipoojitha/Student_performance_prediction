@@ -1,0 +1,141 @@
+{% extends 'users/userbase.html' %}
+{% block contents %}
+
+<!DOCTYPE html>
+  <html>
+  <style>
+  input[type=text], select {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  input[type=submit] {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  input[type=submit]:hover {
+    background-color: #45a049;
+  }
+  
+  .formDiv {
+    margin: 0 200px;
+    border-radius: 5px;
+    background-color: #f2f2f2;
+    padding: 20px;
+  }
+  </style>
+
+<body>
+    <div class="formDiv">
+<h2 align="center" style="color:rgb(50, 19, 190);font-weight:bold;">Passed: {{ msg }}</h2>
+<form action="" method="POST">
+    {% csrf_token %}
+<center>
+    {% comment %} <label>school:</label>
+    <input type="text" id="school" name="school" required><br> {% endcomment %}
+
+    <label>sex:</label>
+    <input type="text" id="sex" name="sex" required><br>
+
+    {% comment %} <label>age:</label>
+    <input type="text" id="age" name="age" required><br> {% endcomment %}
+
+    <label>address:</label>
+    <input type="text" id="address" name="address" required><br>
+
+    <label>famsize:</label>
+    <input type="text" id="famsize" name="famsize" required><br>
+
+    <label>Pstatus:</label>
+    <input type="text" id="Pstatus" name="Pstatus" required><br>
+
+    {% comment %} <label>Medu:</label>
+    <input type="text" id="Medu" name="Medu" required><br>
+
+    <label>Fedu:</label>
+    <input type="text" id="Fedu" name="Fedu" required><br> {% endcomment %}
+
+    <label>Mjob:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>Fjob:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>reason:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>guardian:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    {% comment %} <label>traveltime:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>studytime:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>failures:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br> {% endcomment %}
+
+    <label>schoolsup:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>famsup:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>paid:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>activities:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>nursery:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>higher:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>internet:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>romantic:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    {% comment %} <label>famrel:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>freetime:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>goout:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>Dalc:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>Walc:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>health:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br>
+
+    <label>absences:</label>
+    <input type="text" id="Mjob" name="Mjob" required><br> {% endcomment %}
+    
+
+    <input type="submit" value="submit">
+</center>
+</div>
+</body>
+</html>
+
+{% endblock %}
